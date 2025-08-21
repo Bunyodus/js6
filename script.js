@@ -11,16 +11,14 @@ for (const key in obj) {
 }
 console.log(obj);
 
-const zakazObj = cartObj()
-const zakazJSON = JSON.stringify(zakazObj)
-console.log(zakazJSON);
+const zakaz = cartObj()
 
 let narx = 0
 let consol = ""
 
-for (let key in zakazObj) {
-    consol+=(key+' '+zakazObj[key].info+' , ')
-    narx += zakazObj[key].price
+for (let key in zakaz) {
+    consol+=(key+' '+zakaz[key].info+' , ')
+    narx += zakaz[key].price
 }
 console.log(`Sizning buyurtmalaringiz : ${consol}`);
 console.log(`Umumiy narx: ${narx}+xizmat narxi (5000) so'm`)
